@@ -8,7 +8,7 @@ Là sinh viên Kỹ thuật Phần mềm tại Đại học Đồng Tháp, đị
 
 ## 👩‍💻 Về bản thân
 
-- 🎓 **Học vấn:** Sinh viên năm 3 Công nghệ phần mềm - Đạt học bổng Khuyến khích học tập.
+- 🎓 **Học vấn:** Sinh viên năm 3 ngành Khoa học máy tính - Đạt học bổng Khuyến khích học tập.
 - 🎯 **Mục tiêu:** Manual QA / Automation Tester Intern & Fresher.
 - 🔍 **Đang trau dồi:** Automation Testing (Pytest), API Testing (Postman), và Tiếng Anh chuyên ngành.
 - 💬 **Hỏi mình về:** Lập Test Plan, thiết kế Test Cases, C#, Java, OOP, SQL.
